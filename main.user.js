@@ -1,3 +1,11 @@
+// ==UserScript==
+// @name         Anestesia
+// @namespace    anestesia-med
+// @version      1.0
+// @description  Anestesia
+// @match        https://apps.sbahq.org/sgap/anestesia.php
+// @grant        none
+// ==/UserScript==
 
 (function() {
     'use strict';
