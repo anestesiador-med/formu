@@ -113,7 +113,7 @@ const specialties = [
   [5, '125'] // Cardiovascular
 ]
 
-const specialty = pickChoice(specialties)[1] 
+const specialty = 127
 
 form.frmespec = specialty
 
