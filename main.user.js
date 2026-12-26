@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anestesia
 // @namespace    anestesia-med
-// @version      1.1
+// @version      1.2
 // @description  Anestesia
 // @match        https://apps.sbahq.org/sgap/anestesia.php
 // @downloadURL  https://raw.githubusercontent.com/anestesiador-med/formu/refs/heads/main/main.user.js
@@ -113,7 +113,7 @@ const specialties = [
   [5, '125'] // Cardiovascular
 ]
 
-const specialty = 127
+const specialty = pickChoice(specialties)[1]
 
 form.frmespec = specialty
 
