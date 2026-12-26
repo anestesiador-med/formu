@@ -14,17 +14,17 @@
 
 function pickChoice(choices) {
 
-  rand = Math.floor(Math.random() * 100);
-  choice = -1;
+  var rand = Math.floor(Math.random() * 100);
+  var choice = -1;
   
-  for (i = 0; i < choices.length; i++) {
+  for (var i = 0; i < choices.length; i++) {
     if (i === 0) {
-      min = 0;
+      var min = 0;
 
     } else {
       min = 0;
 
-      for (i2 = 0; i2 < i; i2++) {
+      for (var i2 = 0; i2 < i; i2++) {
         min += choices[i2][0];
       }
 
@@ -32,11 +32,11 @@ function pickChoice(choices) {
     }
 
     if (i === 0) {
-      max = choices[i][0];
+      var max = choices[i][0];
     } else {
       max = 0;
 
-      for (i2 = 0; i2 < i + 1; i2++) {
+      for (var i2 = 0; i2 < i + 1; i2++) {
         max += choices[i2][0];
       }
     }
