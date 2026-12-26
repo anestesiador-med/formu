@@ -1,3 +1,7 @@
+
+(function() {
+    'use strict';
+
 function pickChoice(choices) {
 
   rand = Math.floor(Math.random() * 100);
@@ -292,3 +296,4 @@ for (const [key, value] of Object.entries(form)) {
   element.value = value
   element.dispatchEvent(new Event('change', { bubbles: true }))  
 }
+})();
