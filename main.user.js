@@ -4,6 +4,8 @@
 // @version      1.0
 // @description  Anestesia
 // @match        https://apps.sbahq.org/sgap/anestesia.php
+// @downloadURL  https://raw.githubusercontent.com/anestesiador-med/formu/refs/heads/main/main.user.js
+// @updateURL    https://raw.githubusercontent.com/anestesiador-med/formu/refs/heads/main/main.user.js
 // @grant        none
 // ==/UserScript==
 
