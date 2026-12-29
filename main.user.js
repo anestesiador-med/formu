@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anestesia
 // @namespace    anestesia-med
-// @version      1.3
+// @version      1.4
 // @description  Anestesia
 // @match        https://apps.sbahq.org/sgap/anestesia.php
 // @downloadURL  https://raw.githubusercontent.com/anestesiador-med/formu/refs/heads/main/main.user.js
@@ -392,10 +392,15 @@
     form.frmtipo = "7001";
   }
 
-  form.frmsexo = pickChoice([
-    [50, "108"],
-    [50, "109"],
-  ])[1];
+  if (form.frmespec == "128" || form.frmespec == "2225") {
+    form.frmsexo = "109";
+  } else {
+    form.frmsexo = pickChoice([
+      [50, "108"],
+      [50, "109"],
+    ])[1];
+  }
+
   form.frmvisita = pickChoice([
     [50, "1"],
     [50, "2"],
