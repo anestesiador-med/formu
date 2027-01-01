@@ -406,10 +406,14 @@
     [50, "2"],
   ])[1];
 
-  if (form.frmespec == "133") {
+  if (form.frmespec == "133" || form.frmespec == "2225") {
     form.frmregint = "119";
     form.frmregat = "121";
-  } else if (form.frmespec == "128" || form.frmespec == "140") {
+  } else if (
+    form.frmespec == "128" ||
+    form.frmespec == "140" ||
+    form.frmespec == "125"
+  ) {
     form.frmregint = "118";
     form.frmregat = "120";
   } else {
