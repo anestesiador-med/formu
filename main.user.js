@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anestesia
 // @namespace    anestesia-med
-// @version      1.4
+// @version      1.5
 // @description  Anestesia
 // @match        https://apps.sbahq.org/sgap/anestesia.php
 // @downloadURL  https://raw.githubusercontent.com/anestesiador-med/formu/refs/heads/main/main.user.js
@@ -158,13 +158,13 @@
   });
 
   const specialties = [
-    [25, "127"], // Cirurgia Geral
+    [27, "127"], // Cirurgia Geral
     [15, "128"], // Cirurgia Ginecologica
     [10, "7648"], // Cirurgia Oncologica
     [2.5, "140"], // Cirurgia Plastica
     [12.5, "136"], // Cirurgia Toracica
     [2.5, "2225"], // Mastologia
-    [2.5, "129"], // Neurocirurgia
+    [0.5, "129"], // Neurocirurgia
     [12.5, "133"], // Ortopedia
     [2.5, "137"], // Urologia
     [5, "125"], // Cardiovascular
@@ -406,17 +406,25 @@
     [50, "2"],
   ])[1];
 
-  form.frmregint = pickChoice([
-    [50, "118"],
-    [50, "119"],
-  ])[1];
-
-  if (form.frmregint == "118") {
-    form.frmregat = "120";
-  }
-
-  if (form.frmregint == "119") {
+  if (form.frmespec == "133") {
+    form.frmregint = "119";
     form.frmregat = "121";
+  } else if (form.frmespec == "128" || form.frmespec == "140") {
+    form.frmregint = "118";
+    form.frmregat = "120";
+  } else {
+    form.frmregint = pickChoice([
+      [50, "118"],
+      [50, "119"],
+    ])[1];
+
+    if (form.frmregint == "118") {
+      form.frmregat = "120";
+    }
+
+    if (form.frmregint == "119") {
+      form.frmregat = "121";
+    }
   }
 
   if (form.frmespec == "125") {
