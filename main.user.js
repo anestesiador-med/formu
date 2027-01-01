@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anestesia
 // @namespace    anestesia-med
-// @version      1.5
+// @version      1.5.1
 // @description  Anestesia
 // @match        https://apps.sbahq.org/sgap/anestesia.php
 // @downloadURL  https://raw.githubusercontent.com/anestesiador-med/formu/refs/heads/main/main.user.js
